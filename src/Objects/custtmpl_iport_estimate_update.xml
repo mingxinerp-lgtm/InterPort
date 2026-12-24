@@ -1,0 +1,9 @@
+<advancedpdftemplate scriptid="custtmpl_iport_estimate_update" standard="STDTMPLEMPTY">
+  <description></description>
+  <displaysourcecode>T</displaysourcecode>
+  <isinactive>F</isinactive>
+  <preferred>T</preferred>
+  <printtype>TRANSACTION</printtype>
+  <title>.iPort Quote PDF/HTML Template-V2</title>
+  <trantype>ESTIMATE</trantype>
+</advancedpdftemplate>

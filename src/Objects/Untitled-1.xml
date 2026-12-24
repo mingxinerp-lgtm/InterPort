@@ -1,0 +1,360 @@
+<?xml version="1.0"?><!DOCTYPE pdf PUBLIC "-//big.faceless.org//report" "report-1.1.dtd">
+<pdf>
+<head>
+	<link name="NotoSans" type="font" subtype="truetype" src="${nsfont.NotoSans_Regular}" src-bold="${nsfont.NotoSans_Bold}" src-italic="${nsfont.NotoSans_Italic}" src-bolditalic="${nsfont.NotoSans_BoldItalic}" bytes="2" />
+	<#if .locale == "zh_CN">
+		<link name="NotoSansCJKsc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKsc_Regular}" src-bold="${nsfont.NotoSansCJKsc_Bold}" bytes="2" />
+	<#elseif .locale == "zh_TW">
+		<link name="NotoSansCJKtc" type="font" subtype="opentype" src="${nsfont.NotoSansCJKtc_Regular}" src-bold="${nsfont.NotoSansCJKtc_Bold}" bytes="2" />
+	<#elseif .locale == "ja_JP">
+		<link name="NotoSansCJKjp" type="font" subtype="opentype" src="${nsfont.NotoSansCJKjp_Regular}" src-bold="${nsfont.NotoSansCJKjp_Bold}" bytes="2" />
+	<#elseif .locale == "ko_KR">
+		<link name="NotoSansCJKkr" type="font" subtype="opentype" src="${nsfont.NotoSansCJKkr_Regular}" src-bold="${nsfont.NotoSansCJKkr_Bold}" bytes="2" />
+	<#elseif .locale == "th_TH">
+		<link name="NotoSansThai" type="font" subtype="opentype" src="${nsfont.NotoSansThai_Regular}" src-bold="${nsfont.NotoSansThai_Bold}" bytes="2" />
+	</#if>
+    <macrolist>
+        <macro id="nlheader">
+            
+<table class="header" style="width: 100%;"><tr>
+<td rowspan="3" align="center"><#if record.subsidiary = "Interport Maintenance Co., Inc."><#if companyInformation.logoUrl?length != 0><@filecabinet nstype="image" style="width: 220px; height: 40px;" src="https://4583075.app.netsuite.com/core/media/media.nl?id=1412887&c=4583075&h=hL3152YHEYlzwcHc9Gc4cFKg6IX_ECl3jJSCAntysh49XR4g" /> </#if> <#elseif record.subsidiary = "Interport Container Solutions, Inc."> <#if companyInformation.logoUrl?length != 0><@filecabinet nstype="image" style="width: 60%; height: 60%; float: center;" src="${companyInformation.logoUrl}" /> </#if> <#elseif record.subsidiary = "635 Secure Parking, Inc."> <span style="font-size: 26px;"><strong>635 Secure Parking, Inc.</strong></span> </#if></td>
+</tr></table>
+  
+        </macro>
+        <macro id="nlfooter">
+            <#if record.subsidiary = "Interport Maintenance Co., Inc.">
+<table class="footer" style="width: 100%;"><tr>
+<td align="left">Interport Maintenance Co., Inc.</td>
+<td align="center"><span style="font-size: 12px;"><strong>Remit To Address:</strong></span></td>
+<td align="right">Wire Transfer To:</td>
+</tr>
+<tr>
+<td align="left">635 Delancy Street</td>
+<td align="center"><span style="font-size: 12px;"><strong>Interport Maintenance Co., Inc.</strong></span></td>
+<td align="right">Interport Maintenance Co., Inc.</td>
+</tr>
+<tr>
+<td align="left">Newark, NJ 07105</td>
+<td align="center"><span style="font-size: 12px;"><strong>PO Box 40130</strong></span></td>
+<td align="right">Account #: 831220244</td>
+</tr>
+<tr>
+<td align="left">Phone: (973) 589-2329</td>
+<td align="center"><span style="font-size: 12px;"><strong>Newark, NJ 07101-4001</strong></span></td>
+<td align="right">Provident Bank</td>
+</tr>
+<tr>
+<td align="left">Fax: (973) 215-2202</td>
+<td align="center">&nbsp;</td>
+<td align="right">ABA #: 221272303</td>
+</tr>
+<tr>
+<td align="left"><u><span style="color: #0000ff;">accounting@iport.com</span></u></td>
+<td align="center"><span style="font-size: 12px;"><strong>www.iport.com</strong></span></td>
+<td align="right">SWIFT CODE: PRNDUS33XXX</td>
+</tr></table>
+<#elseif record.subsidiary = "Interport Container Solutions, Inc.">
+<table class="footer" style="width: 100%;"><tr>
+<td align="center"><span style="font-size: 12px;"><strong>Interport Container Solutions, Inc</strong></span></td>
+</tr>
+<tr>
+<td align="center"><span style="font-size: 12px;"><strong>635 Delancy Street</strong></span></td>
+</tr>
+<tr>
+<td align="center"><span style="font-size: 12px;"><strong>Newark, NJ 07105</strong></span></td>
+</tr>
+<tr>
+<td align="center"><span style="font-size: 12px;"><strong>Phone: (973) 589-2329</strong></span></td>
+</tr>
+<tr>
+<td align="center"><span style="font-size: 12px;"><strong>Fax: (973) 215-2202</strong></span></td>
+</tr>
+<tr>
+<td align="center"><span style="font-size: 12px;"><strong>accounting@iport.com</strong></span></td>
+</tr></table>
+<#elseif record.subsidiary = "635 Secure Parking, Inc.">
+<table class="footer" style="width: 100%;"><tr>
+<td align="left">635 Secure Parking, Inc.</td>
+<td align="center"><span style="font-size: 12px;"><strong>Remit To Address:</strong></span></td>
+<td align="right">Wire Transfer To:</td>
+</tr>
+<tr>
+<td align="left">635 Delancy Street</td>
+<td align="center"><span style="font-size: 12px;"><strong>635 Secure Parking, Inc.</strong></span></td>
+<td align="right">635 Secure Parking, Inc.</td>
+</tr>
+<tr>
+<td align="left">Newark, NJ 07105</td>
+<td align="center"><span style="font-size: 12px;"><strong>635 Delancy Street</strong></span></td>
+<td align="right">Account #: 8812211491</td>
+</tr>
+<tr>
+<td align="left">Phone: (973) 589-2329</td>
+<td align="center"><span style="font-size: 12px;"><strong>Newark, NJ 07105</strong></span></td>
+<td align="right">Provident Bank</td>
+</tr>
+<tr>
+<td align="left">Fax: (973) 215-2202</td>
+<td align="center">&nbsp;</td>
+<td align="right">ABA #: 221272303</td>
+</tr>
+<tr>
+<td align="left"><u><span style="color: #0000ff;">accounting@iport.com</span></u></td>
+<td align="center"><span style="font-size: 12px;"><strong>www.635SecureParking.com</strong></span></td>
+<td align="right">SWIFT CODE: PRNDUS33XXX</td>
+</tr></table>
+</#if>
+        </macro>
+    </macrolist>
+    <style type="text/css">table {
+        <#if .locale == "zh_CN">
+            font-family: stsong, sans-serif;
+        <#elseif .locale == "zh_TW">
+            font-family: msung, sans-serif;
+        <#elseif .locale == "ja_JP">
+            font-family: heiseimin, sans-serif;
+        <#elseif .locale == "ko_KR">
+            font-family: hygothic, sans-serif;
+        <#elseif .locale == "ru_RU">
+            font-family: verdana;
+        <#else>
+            font-family: sans-serif;
+        </#if>
+            font-size: 9pt;
+            table-layout: fixed;
+        }
+        th {
+            font-weight: bold;
+            font-size: 8pt;
+            vertical-align: middle;
+            padding: 5px 6px 3px;
+            background-color: #e3e3e3;
+            color: #333333;
+        }
+        td {
+            padding: 4px 6px;
+        }
+        b {
+            font-weight: bold;
+            color: #333333;
+        }
+        table.header td {
+            padding: 0px;
+            font-size: 10pt;
+        }
+        table.footer td {
+            padding: 0px;
+            font-size: 8pt;
+        }
+        table.itemtable th {
+            padding-bottom: 10px;
+            padding-top: 10px;
+        }
+        table.body td {
+            padding-top: 2px;
+        }
+        table.total {
+            page-break-inside: avoid;
+        }
+        tr.totalrow {
+            background-color: #e3e3e3;
+            line-height: 200%;
+        }
+        td.totalboxtop {
+            font-size: 12pt;
+            background-color: #e3e3e3;
+        }
+        td.addressheader {
+            font-size: 8pt;
+            padding-top: 6px;
+            padding-bottom: 2px;
+        }
+        td.address {
+            padding-top: 0px;
+        }
+        td.totalboxmid {
+            font-size: 28pt;
+            padding-top: 20px;
+            background-color: #e3e3e3;
+        }
+        td.totalboxbot {
+            background-color: #e3e3e3;
+            font-weight: bold;
+        }
+        span.title {
+            font-size: 28pt;
+        }
+        span.number {
+            font-size: 16pt;
+        }
+        span.itemname {
+            font-weight: bold;
+            line-height: 150%;
+        }
+        hr {
+            width: 100%;
+            color: #d3d3d3;
+            background-color: #d3d3d3;
+            height: 1px;
+        }
+</style>
+</head>
+<body header="nlheader" header-height="10%" footer="nlfooter" footer-height="40pt" padding="0.5in 0.5in 0.5in 0.5in" size="Letter">
+    <table style="width: 100%; margin-top: 10px;"><tr>
+<td class="addressheader" colspan="3"><strong>${record.billaddress@label}</strong></td>
+<td class="addressheader" colspan="3"><strong>${record.shipaddress@label}</strong></td>
+<#if record.subsidiary = "Interport Container Solutions, Inc.">
+<td class="totalboxtop" colspan="3" align="center"><strong>Rental Agreement</strong></td>
+<#elseif record.subsidiary != "Interport Container Solutions, Inc.">
+<td class="totalboxtop" colspan="3" align="center"><strong>Sales Order/Invoice</strong></td>
+</#if></tr>
+<tr>
+<td class="address" colspan="3" rowspan="3">${record.billaddress}</td>
+<td class="address" colspan="3" rowspan="3">${record.shipaddress}</td>
+<td class="totalboxbot" colspan="1" align="right"><strong>Record #:</strong></td>
+<td class="totalboxbot" colspan="2" align="left">${record.tranid}</td>
+</tr>
+<tr>
+<td class="totalboxbot" colspan="1" align="right"><strong>${record.trandate@label}:</strong></td>
+<td class="totalboxbot" colspan="2" align="left"><#if record.subsidiary = "Interport Container Solutions, Inc.">${record.startdate} <#elseif record.subsidiary != "Interport Container Solutions, Inc.">${record.trandate}</#if></td>
+</tr>
+<tr>
+<td class="totalboxbot" colspan="1" align="right"><strong>Company:</strong></td>
+<td class="totalboxbot" colspan="2" align="left">${record.entity.companyname}</td>
+</tr></table>
+<table class="body" style="width: 100%; margin-top: 10px;"><tr>
+<th>${record.terms@label}</th>
+<#if record.subsidiary = "Interport Container Solutions, Inc.">
+<th>Container #</th>
+</#if>
+<th>${record.otherrefnum@label}</th>
+<th>${record.fob@label}</th>
+<th>${record.salesrep@label}</th>
+</tr>
+<tr>
+<td>${record.terms}</td>
+<#if record.subsidiary = "Interport Container Solutions, Inc.">
+<td>${record.custbody_container_rental_num}</td>
+</#if>
+<td>${record.otherrefnum}</td>
+<td>${record.fob}</td>
+<td>${record.salesrep}</td>
+</tr></table>
+<#if record.item?has_content>
+<table class="itemtable" style="width: 100%; margin-top: 10px;"><!-- start items --><#list record.item as item><#if item_index==0>
+<thead>
+<tr><#if record.subsidiary != "Interport Container Solutions, Inc.">
+<th colspan="3" align="center">${item.quantity@label}</th>
+</#if>
+<th colspan="12">${item.item@label}</th>
+<#if record.subsidiary != "Interport Container Solutions, Inc.">
+<th colspan="3">Unit Numbers</th>
+</#if>
+<th colspan="4" align="right">${item.rate@label}</th>
+<th colspan="4" align="right">${item.amount@label}</th>
+</tr>
+</thead>
+</#if><tr><#if record.subsidiary != "Interport Container Solutions, Inc."><#if item.amount?string==''>
+<td colspan="3" align="center">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${item.quantity}</td>
+<#else>
+<td colspan="3" align="center">${item.quantity}</td>
+</#if></#if><#if item.amount?string==''>
+<td colspan="12">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;${item.item}<br />&nbsp;&nbsp;&nbsp;&nbsp;${item.description}</td>
+<#else>
+<td colspan="12">${item.item}<br />${item.description}</td>
+</#if><#if record.subsidiary != "Interport Container Solutions, Inc.">
+<td colspan="3">${item.inventorydetail}</td>
+</#if>
+<td colspan="4" align="right">${item.rate}</td>
+<td colspan="4" align="right">${item.amount}</td>
+</tr>
+</#list><!-- end items --></table>
+<hr /></#if>
+<table class="total" style="width: 100%; margin-top: 8px;"><tr>
+<td colspan="4" rowspan="2"><strong>COMMENTS:</strong>&nbsp;${record.custbody_external_comments}</td>
+<td align="right"><strong>${record.subtotal@label}</strong></td>
+<td align="right">${record.subtotal}</td>
+</tr>
+<tr>
+<td align="right"><strong>${record.taxtotal@label} (${record.taxrate}%)</strong></td>
+<td align="right">${record.taxtotal}</td>
+</tr>
+<tr class="totalrow">
+<td colspan="4">&nbsp;</td>
+<td align="right"><strong>${record.total@label}</strong></td>
+<td align="right">${record.total}</td>
+</tr></table>
+<#if record.subsidiary = "Interport Container Solutions, Inc.">
+<table style="width: 100%;" cellspacing="3" cellpadding="3"><tr>
+<td colspan="2" align="center">By signing below, you agree to the terms and conditions on the following pages.</td>
+</tr>
+<tr>
+<td><br />&nbsp;</td>
+<td><br />&nbsp;</td>
+</tr>
+<tr>
+<td>Authorized Signature (Customer)</td>
+<td>Authorized Signature (Interport)</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Print Name (Customer)</td>
+<td>Print Name (Interport)</td>
+</tr>
+<tr>
+<td>Date:</td>
+<td>Date:</td>
+</tr></table>
+</#if><#if record.subsidiary != "Interport Container Solutions, Inc.">
+<table style="width: 100%; margin-top: 10px;"><tr>
+<td>
+<p><span style="font-size: 14px;">For a list of our Containers For Sale click <a href="https://www.iport.com/wp-content/uploads/2024/05/Interport.Container.Product.List_.05.22.24.pdf">HERE</a>.</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-size: 14px;">For information about Interport's capabilities and services&nbsp;click <a href="https://bit.ly/Capabilities22">HERE</a>.</span></p>
+</td>
+</tr>
+<tr>
+<td><#if record.shipstate = "AA"> </#if></td>
+<td>
+<p><#if record.custbody_ebiz_template_payment_link?has_content> <a style="color: blue; font-size: 10pt; font-weight: normal;" href="${record.custbody_ebiz_template_payment_link}" target="_blank" rel="noopener">Click to PAY NOW</a> </#if></p>
+</td>
+</tr></table>
+</#if><#if record.subsidiary = "Interport Maintenance Co., Inc.">
+<pbr />
+
+
+<table style="width: 100%;"><tr>
+<td align="center"><span style="font-size: 14px;"><strong>Terms and Conditions of Sale</strong></span></td>
+</tr>
+<tr>
+<td><span style="font-size: 9px;">1.&nbsp; &nbsp;<strong>Delivery or Pickup of Equipment.</strong><br />Unless otherwise indicated on this invoice, all Equipment is sold to Buyer by Interport Maintenance Co., Inc. (“Interport”) on an “as-is, where-is” basis.&nbsp; All sales are final; any cancellations or returns are at Interport’s sole discretion and may be subject to an administrative fee, a restocking charge, or both.&nbsp; Interport shall have no liability whatsoever for loss or damage due to late delivery or non-delivery of Equipment subject to this invoice.&nbsp; Furthermore, if Interport’s performance of the sale of any Equipment to Buyer is, in whole or in part, prevented or hindered by any cause whatsoever, Interport shall have the right to cancel, without any liability on its part, all or any portion or portions of this sale.&nbsp; Should Buyer fail to pick up or accept delivery of Equipment within ninety (90) calendar days after the date Buyer receives from Interport confirmation of release of Equipment, then Interport reserves the right, at its sole option and discretion, in addition to any other remedy Interport may have in law or in equity, to (a) cancel the sale; (b) charge Buyer storage at the rate of US$1.00 per Twenty-foot Equivalent Unit (TEU) per calendar day, commencing as of the 91<sup>st</sup> calendar day following confirmation of release; (c) sell the Equipment to another buyer; (d) retain all funds paid; or (e) any combination of (a) through (d) above.&nbsp; In the event Equipment is sold FOB Buyer’s location, then Buyer acknowledges that delivery is effectuated by a third-party carrier who is an independent contractor and for whose performance or conduct Interport assumes no liability whatsoever.<br /><br />2.&nbsp; <strong>&nbsp;Disclaimer of Warranties.</strong><br />Buyer acknowledges that Equipment may be used equipment and that, in any event, Equipment is sold “as-is”.&nbsp; Interport disclaims and Buyer waives and releases Interport from any and all representations and warranties, either express or implied, as to any matter whatsoever, including without limitation (a) the design, condition, availability, operation, merchantability, or fitness for use of the Equipment; (b) the fitness of the Equipment for any particular use or purpose by Buyer; and (c) the conformity of the Equipment to the specifications required by any country or political subdivision within which the Equipment may be used.&nbsp; Buyer acknowledges and agrees that Interport shall have no liability to Buyer for any claim, loss, or damage caused by or alleged to have been caused directly, indirectly, incidentally, or consequentially by the Equipment, or by any inadequacy thereof or deficiency therein, or by any incident whatsoever in connection therewith whether arising in strict liability or otherwise.<br /><br />3.&nbsp; &nbsp;<strong>Taxes.</strong><br />Buyer agrees to assume exclusive liability for and to pay, indemnify and hold Interport harmless from all sales or use taxes, transfer, title, and registration fees, VAT, domestication, personal property taxes or other taxes, tolls, levies, imposts, duties, or governmental charges, including any penalties, fines, or service charges thereon, that may be imposed in connection with the sale of Equipment to Buyer or any services rendered by Interport in connection with this invoice; Buyer further agrees that it will act as importer of record with respect to all Equipment.<br /><br />4.&nbsp; &nbsp;<strong>Title and Payment.</strong><br />Title to Equipment will be transferred to Buyer on the date such Equipment is interchanged out of Interport’s or its agent’s depot, terminal, or yard facility.&nbsp; If a transaction involves the extension of credit to Buyer, payment will be due within 30 calendar days of the date of invoice unless otherwise clearly indicated by Interport on the face of said invoice.&nbsp; If any payments due Interport hereunder are not paid in full when due, Interport may, without prejudice to any other remedy it may have, charge Buyer a service charge at the rate of eighteen percent (18%) per annum, or the legal maximum permitted, whichever is lower, on the unpaid balance.<br /><br />5.&nbsp; &nbsp;<strong>Markings and Plates.</strong><br />Buyer shall, at its own expense, promptly remove all prefixes and ownership markings, and permanently eliminate any name and proprietary ACEP approval number from the Consolidated Data Plate on each unit of Equipment.&nbsp; Buyer will defend at its own expense and indemnify and hold harmless Interport, its agents, employees, and indemnitees from and against any and all claims, losses, damages, liabilities, demands, actions, costs, expenses, and fees (including attorney’s fees) arising out of, or in connection with, the sale of the Equipment to Buyer or any subsequent use, operation, or disposition of the Equipment.<br /><br />6.&nbsp; &nbsp;<strong>Miscellaneous.</strong></span>
+<div style="margin-left: 40px;"><span style="font-size: 9px;">a)</span>&nbsp; &nbsp;<strong style="font-size: 9px;">Consequential Damages</strong><span style="font-size: 9px;">.&nbsp;&nbsp;Under no circumstances shall Interport be liable hereunder for any lost profits or for special, consequential, or exemplary damages, even if Interport has been advised of the possibility of such damages.<br />b)&nbsp; <strong>&nbsp;Remedies.</strong>&nbsp;&nbsp;The remedies reserved to Interport herein shall be cumulative and in addition to any other or further remedies provided by law.<br />c)&nbsp; &nbsp;<strong>Non-Waiver.</strong>&nbsp;&nbsp;Interport’s failure to insist on performance of any of the terms and conditions of this invoice, or Interport’s waiver of any breach, shall not act as a waiver of any other term or condition or any subsequent breach.<br />d)&nbsp; &nbsp;<strong>Assignment.</strong>&nbsp;&nbsp;Buyer may not assign this invoice or any of its rights or obligations herein without Interport’s prior written consent, which consent may be withheld by Interport for no reason or for any reason.<br />e)&nbsp; &nbsp;<strong>Jurisdiction and Law.</strong>&nbsp;&nbsp;This invoice, and any rights and liabilities arising out of or relating to this invoice, shall be governed by the laws in effect in the State of New Jersey.&nbsp; Interport may require that any dispute or proceeding arising out of or relating to this invoice shall, at Interport’s sole option and discretion, be brought only in state or federal courts having jurisdiction over the City of Newark or the County of Essex, or before the American Arbitration Association in Newark, New Jersey.&nbsp; Buyer consents to jurisdiction and venue in those courts.&nbsp; Buyer agrees to pay Interport’s costs and attorney’s fees in any action brought to enforce any of the provisions of this invoice or any right granted to Interport hereunder.<br />f)&nbsp; &nbsp; <strong>Entire Agreement</strong>.&nbsp;&nbsp;It is understood and agreed that this invoice embodies the complete understanding of Buyer and Interport relative to this sale and that the terms and conditions of this invoice may not be revised or modified in any way except by a written instrument specifically purporting to do so signed by Buyer and Interport.</span></div>
+</td>
+</tr></table>
+<#elseif record.subsidiary = "Interport Container Solutions, Inc.">
+<pbr />
+
+
+<table style="width: 100%;"><tr>
+<td align="center"><span style="font-size: 14px;"><strong>Terms and Conditions of Sale</strong></span></td>
+</tr>
+<tr>
+<td><span style="font-size: 11px;"><strong><u>Container</u></strong>: lnterport Container Solutions, Inc. ("lnterport") hereby agrees to provide to Customer the container(s) described on Page 1 hereof (the "Container") in accordance with the terms and conditions set forth herein.&nbsp; Customer acknowledges and agrees that Customer does not hereby acquire any right, title, or interest in or to the Container, except the right to possess and use the Container so long as this Rental Agreement is in effect.<br /><strong><u>Term</u></strong>.&nbsp; The initial term of this Agreement shall be for a period commencing on the Date of Rental Commencement set forth on Page 1 hereof and ending three (3) months thereafter (the "Initial Term"). Thereafter this Agreement shall automatically renew for successive periods of one (1) month (each, a "Renewal Term").&nbsp; Customer must provide no less than ten (10) days' advance written notice to terminate this Agreement at any time following the expiration of the Initial Term, whereupon this Agreement shall terminate (the "Termination Date"). All Rental Charges plus any other amounts then due and owing under this Agreement shall become immediately due and payable no later than the Termination Date, and this Agreement shall terminate upon the later of the Termination Date or lnterport's receipt of such payment. As used in this Agreement, the Initial Term and each Renewal Term shall be referred to collectively as the "Term".<br /><strong><u>Payment</u>.</strong>&nbsp; In exchange for use of the Container, Customer shall pay to lnterport all charges as set forth on Page 1 hereof, including without limitation the Delivery Charge, Pickup Charge, Rental Charges, and all applicable sales taxes. All Initial Payments shall be due upon execution hereof, and all Future Payments shall be due on the first day of each month throughout the Term. Unless lnterport has approved Customer's account for invoicing, all payments due hereunder shall be made in accordance with a Credit Card Authorization Form to be completed by Customer.&nbsp; If any amount due hereunder is not received by lnterport when due, lnterport shall be entitled to a Late Charge in the amount of ten percent (10%) of such unpaid amount.<br /><strong><u>Permitted Use</u></strong>. Customer agrees to use the Container exclusively for the storage of personal property, merchandise, supplies, or other material, and for no other use.&nbsp; Customer shall only use the Container in the manner for which it has been intended and in all events in full compliance with all laws, ordinances, or other governmental regulations as they may be supplemented.&nbsp; Customer is hereby strictly prohibited from moving, removing, or relocating all or any part of the Container from the Delivery Address without the prior written consent of lnterport, which consent may be withheld in lnterport's sole discretion.&nbsp; Customer shall not use, keep, or permit to be used or kept any hazardous material or foul or noxious gas, liquid, or other substance in the Container, nor permit nor suffer the Container to be used in a manner offensive or objectionable to lnterport by reason of noise, odors, or vibrations.&nbsp; Customer shall not use the Container for housing accommodations or lodging or sleeping purposes, nor do any cooking nor food preparation therein.<br /><strong><u>Liens</u></strong>.&nbsp; During the Term, Customer shall not directly or indirectly create, incur, assume, or suffer to exist any mortgage, security interest, lien, or encumbrance on the Container or on lnterport's or any assignee's title thereto or interest therein. Customer, at its own expense, shall promptly take such action as may be necessary to keep the Container free and clear of, and to duly discharge, any such mortgage, security interest, lien, or encumbrance not excepted above.<br /><strong><u>Inspection and Repair</u></strong>.&nbsp; lnterport shall have the right, but not the obligation, to inspect the Container at any time. Customer shall i) return the Container in the same condition as same was originally received, normal wear and tear excepted; ii) promptly notify lnterport in writing of any damage to the Container that may occur during the Term; iii) be responsible for, and promptly reimburse lnterport for, any such damage; and iv) not arrange nor perform any repairs to the Container without the prior written consent of lnterport, which consent may be withheld in lnterport's sole discretion.<br /><strong><u>Risk of Loss</u></strong>. Customer shall bear the entire risk of loss for the Container as a result of fire, theft, collision, or any other damage to the Container, whether or not covered by insurance, and agrees to obtain insurance coverage for said risk, at Customer's sole cost and expense, in an amount not less than one hundred percent (100%) of the replacement value of the Container.&nbsp; Said insurance is to cover any loss as a result of fire, collision, theft, or any other damage to the Container in the name of lnterport.&nbsp; Upon written request from lnterport, Customer shall provide lnterport with proof of said insurance.<br /><strong><u>Insurance</u></strong>. At all times during the Term, Customer shall procure and maintain, at its sole expense, general liability insurance applying to its possession and use of the Container.&nbsp; Such insurance shall have a minimum combined single limit of liability of at least $500 ,000 per occurrence and a general aggregate limit of at least $1,000 ,000.&nbsp; All such policies shall be written to apply to all bodily injury, property damage, and personal injury losses and shall be endorsed to include lnterport and its agents and employees as additional insureds. Such insurance shall further provide that same may not be canceled, terminated, or modified unless the insurer gives lnterport at_ least thirty (30) days' prior written notice thereof.<br /><strong><u>Indemnification</u></strong>. Customer shall indemnify lnterport against, and hold lnterport harmless from, any and all loss, cost, damage, liability, or expense as incurred (including but not limited to attorneys' fees and legal costs) arising out of or related to any claim, suit, or judgment brought by or in favor of any person or persons for damage, loss, or expense due to, but not limited to, bodily injury, including death , or property damage sustained by such person or persons which arises out of, is occasioned by, or is in any way attributable to Customer's use or possession of the Container or the acts or omissions of Customer or its agents, employees, contractors, clients, or invitees, except that caused by the sole active negligence or willful misconduct of lnterport.&nbsp; Such loss or damage shall also include, but not be limited to any environmental damages or any damages resulting from Customer's breach of this Agreement.&nbsp; The provisions of this paragraph shall survive the expiration or earlier termination of this Agreement.</span></td>
+</tr></table>
+
+
+<pbr />
+
+
+<table style="width: 100%;"><tr>
+<td><span style="font-size: 11px;"><strong><u>Container Damage Waiver Program</u></strong>. For Customer's protection and convenience, Interport has automatically enrolled Customer in its Container Damage Waiver Program (the “Program”). The monthly fee for the Program is itemized on the first page of the Rental Agreement and will be billed with the invoice. Customer's participation in the Program relieves Customer of liability for the first $1,000&nbsp; per unit for loss or damage to the Container caused by: acts of vandalism; fire; explosion; earthquake; lightning; windstorm; hail; hurricane; tornado; or flood. <strong>THIS IS NOT AN INSURANCE POLICY OR OTHERWISE CONSTITUTE A CONTRACT FOR INSURANCE AND IT WILL NOT PROTECT CUSTOMER FROM LIABILITY TO THIRD PARTIES.</strong> The Program excludes: (1) use or operation of the Container in a manner prohibited by or in breach of the Rental Agreement; (2) unauthorized use or negligent or willful act of Customer, Customer's employees or agents, improper use of the Container, overloading or improper load distribution, lack of maintenance or neglect of the Container; (3) damage arising from or related to the delivery, pickup, or movement of the Container; (4) damage or loss to a third party’s person or property resulting from any occurrence or accident involving a trailer or other rental container, whether on-road or off-road; (5) damage to the Container's components or fixtures, including, without limitation, shelves, racks cabinets, floor covering, window coverings, lights, or HVAC; (6) acts of vandalism caused by Customer's employees and agents; and (7) theft or loss of, or damage to, any Container contents CUSTOMER IS RESPONSIBLE FOR INSURING ITS OWN PERSONAL PROPERTY AND THE CONTENTS OF THE CONTAINER. Customer may choose to opt out of the Program on the condition that Customer provide a certificate of insurance for property coverage protecting against all loss or damage to the Container, including without limitation, peril or casualty, for not less than 100% of the value of the Container as established by Interport for the full term of the Rental Agreement and naming Interport Container Solutions, Inc. as an additional insured. Customer must report any loss, damage, injury, or claim (a “Claim”) to Interport, in writing, within seventy-two (72) hours of its occurrence and failure to report within such time period may void Customer’s ability to recover under the Program. Customer must cooperate with and provide to Interport all information pertaining to any reported Claim. Interport may alter or amend the terms and conditions of the Program at any time by delivering written notice to the Customer. Customer's participation in the Program will be automatically terminated on the date that rent or any other charges due to be paid by Customer are late or unpaid, or upon expiration or earlier termination of the Rental Agreement.<br /><strong><u>Default</u></strong>.&nbsp;&nbsp; If: (i) Customer fails to pay any amount due hereunder, including without limitation any Rental Charge, Delivery Charge, Pickup Charge, Sales Tax, or Late Charge, when same is due and payable; (ii) Customer fails to adhere to any other provision hereof, including but not limited to strict adherence to paragraph 4. hereinabove;(iii) any proceeding in bankruptcy, receivership or insolvency shall be commenced by or against Customer or its property; (iv) Customer attempts to sell, transfer, assign, pledge, encumber, or otherwise attempt to affect lnterport's ownership rights in the Container; or (iv) Customer makes any assignment for the benefit of its creditors (each of the above referred to as an "Event of Default"); then lnterport shall have the right, but not the obligation , to exercise any one or more of the following remedies: (a) to sue for and recover the outstanding Rental Charges for the remaining Term of the Agreement or for any other amounts due hereunder; (b) to immediately take possession of the Container wherever it may be located, without demand or notice, without any court order or other process of law, and without incurring any liability to Customer for any damages occasioned by such taking of possession; (c) to terminate this Agreement; or (d) to pursue any other remedy now or hereafter existing at law or in equity.<br /><strong><u>Miscellaneous</u></strong>. This Agreement shall be subject to and governed by the laws of the State of New Jersey.&nbsp; If any term or provision of this Agreement or the application thereof to any person or circumstance shall to any extent be declared invalid or unenforceable , the other terms of this Agreement, or the application of such term or provision to persons or circumstances other than those as to which it is held invalid or unenforceable, shall not be affected thereby, and each term and provision of this Agreement shall be valid and be enforced to the fullest extent permitted by law.<br />&nbsp;</span></td>
+</tr></table>
+</#if>
+</body>
+</pdf>
